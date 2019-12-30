@@ -7,7 +7,26 @@
 * [[Sử dụng API Intercept & xác thực JWT|Tutorials:basic:api-intercept-jwt]]
 * [[Sử dụng Presenter & Saved state|Tutorials:basic:presenter-saved-state]]
 # Tài liệu graphics
-* [[Game Director, Renderer, Scene là gì?||Tutorials:graphics:game-director-rendered-scene]]
+* [[Nguyên tắc tổ chức & hoạt động]]
+* [[Node căn bản]]
+* [[Renderer, Scene, Node Group đơn giản]]
+* [[Tạo một Sprite]]
+* [[Vẽ]]
+* [[Font và văn bản]]
+* [[Scheduler]]
+* Action
+** [[Giới thiệu]]
+** [[Action scale, rotate, move]]
+** [[Action tạm dừng và gọi hàm]]
+** [[Action tuần tự và song song]]
+** [[Action lập lại]
+** [[Action thời gian theo đường cong cubic bezier]]
+** [[Action trên đối tượng vẽ]]
+
+
+* [[Animation]]
+
+
 
 
 

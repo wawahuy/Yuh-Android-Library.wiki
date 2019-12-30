@@ -15,13 +15,13 @@
 * [[Font và văn bản]]
 * [[Scheduler]]
 * Action
-1. [[Giới thiệu]]
-2. [[Action scale, rotate, move]]
-3. [[Action tạm dừng và gọi hàm]]
-4. [[Action tuần tự và song song]]
-5. [[Action lập lại]
-6. [[Action thời gian theo đường cong cubic bezier]]
-7. [[Action trên đối tượng vẽ]]
++ [[Giới thiệu]]
++ [[Action scale, rotate, move]]
++ [[Action tạm dừng và gọi hàm]]
++ [[Action tuần tự và song song]]
++ [[Action lập lại]]
++ [[Action thời gian theo đường cong cubic bezier]]
++ [[Action trên đối tượng vẽ]]
 
 
 * [[Animation]]

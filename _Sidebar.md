@@ -1,1 +1,1 @@
-* [[Tutorials]](Hướng Dẫn)
+* * [[Hướng dẫn|Tutorials]]

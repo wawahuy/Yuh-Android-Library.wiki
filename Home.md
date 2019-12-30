@@ -3,6 +3,6 @@
 # Tài Liệu cơ bản
 * [[Cài đặt|Tutorials:basic:install]]
 * [[Sử dụng API Provider|Tutorials:basic:api-provider]]
-* [[Sử dụng API Intercept & Xác thực JWT|Tutorials:basic:api-intercept-jwt]
+* [[Sử dụng API Intercept và xác thực JWT|Tutorials:basic:api-intercept-jwt]
 
 

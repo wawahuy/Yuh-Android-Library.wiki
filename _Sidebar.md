@@ -1,1 +1,2 @@
-* * [[Hướng dẫn|Tutorials]]
+* [[Trang chủ|Home]]
+* [[Hướng dẫn|Tutorials]]

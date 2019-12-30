@@ -7,24 +7,22 @@
 * [[Sử dụng API Intercept & xác thực JWT|Tutorials:basic:api-intercept-jwt]]
 * [[Sử dụng Presenter & Saved state|Tutorials:basic:presenter-saved-state]]
 # Tài liệu graphics
-* [[Nguyên tắc tổ chức & hoạt động]]
-* [[Node căn bản]]
-* [[Renderer, Scene, Node Group đơn giản]]
-* [[Tạo một Sprite]]
-* [[Vẽ]]
-* [[Font và văn bản]]
-* [[Scheduler]]
+* [[Nguyên tắc tổ chức & hoạt động|Tutorials:graphics:nttc-hd]]
+* [[Node căn bản|Tutorials:graphics:node-basic]]
+* [[Renderer, Scene, Node Group đơn giản|Tutorials:graphics:render-scene-node-group]]
+* [[Tạo một Sprite|Tutorials:graphics:sprite]]
+* [[Vẽ|Tutorials:graphics:draw]]
+* [[Font và văn bản|Tutorials:graphics:font-text]]
+* [[Scheduler|Tutorials:graphics:scheduler]]
 * **Action**
-   - [[Giới thiệu]]
-   - [[Action scale, rotate, move]]
-   - [[Action tạm dừng và gọi hàm]]
-   - [[Action tuần tự và song song]]
-   - [[Action lập lại]]
-   - [[Action thời gian theo đường cong cubic bezier]]
-   - [[Action trên đối tượng vẽ]]
-
-
-* [[Animation]]
+   - [[Giới thiệu|Tutorials:graphics:action:intro]]
+   - [[Action scale, rotate, move|Tutorials:graphics:action:scale-rotate-move]]
+   - [[Action tạm dừng và gọi hàm|Tutorials:graphics:action:delay-func]]
+   - [[Action tuần tự và song song|Tutorials:graphics:action:sequences-spawn]]
+   - [[Action lập lại|Tutorials:graphics:action:repeat]]
+   - [[Action thời gian theo đường cong cubic bezier|Tutorials:graphics:action:cubic-bezier]]
+   - [[Action trên đối tượng vẽ|Tutorials:graphics:action:draw]]
+* [[Animation|Tutorials:graphics:animation:]]
 
 
 

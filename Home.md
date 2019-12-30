@@ -14,14 +14,14 @@
 * [[Vẽ]]
 * [[Font và văn bản]]
 * [[Scheduler]]
-* Action
-- [[Giới thiệu]]
-- [[Action scale, rotate, move]]
-- [[Action tạm dừng và gọi hàm]]
-- [[Action tuần tự và song song]]
-- [[Action lập lại]]
-- [[Action thời gian theo đường cong cubic bezier]]
-- [[Action trên đối tượng vẽ]]
+* **Action**
+   - [[Giới thiệu]]
+   - [[Action scale, rotate, move]]
+   - [[Action tạm dừng và gọi hàm]]
+   - [[Action tuần tự và song song]]
+   - [[Action lập lại]]
+   - [[Action thời gian theo đường cong cubic bezier]]
+   - [[Action trên đối tượng vẽ]]
 
 
 * [[Animation]]

@@ -1,5 +1,6 @@
 # Giới thiệu
 **YUH** là thư viện Android, giúp đơn giản hóa mọi tác vụ xử lý. Thư viện hỗ trợ việc truy xuất qua API, xác thực JWT, xây dựng ứng dụng theo mô hình MVP và thư viện đồ họa hướng đối tượng.
+_Tất cả tài liệu hiện tại chưa có nội dung hướng dẫn._
 # Tài liệu cơ bản
 * [[Cài đặt|Tutorials:basic:install]]
 * [[Sử dụng Model & Model Manager|Tutorials:basic:model]]
